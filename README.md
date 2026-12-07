@@ -1,26 +1,25 @@
-## 👋 Hi, I'm MedAli!
+### 👋 Hi, I'm Mohamed Ali Hammami!
 
-I'm a Business Computing student at the university [Ecole Supérieure d'Economie Numérique Manouba](https://esen.rnu.tn/portail/) 🌟  
-Passionate about **programming and  game dev** 💻  
-I'm currently focusing on building projects and improving my coding skills 🚀
-
----
-
-## 🛠 Skills
-
-I code primarily in:  
-- **Python 🐍**  
-- **C ⚙️**  
-- **C# 🎮**  
-
-And I work with tools like:  
-- **Unity 🕹️**  
-- **Visual Studio 🖥️**  
-- **Code Blocks 📝**
+I'm a 2nd-year **Business Intelligence (L2 BI)** student at **Ecole Supérieure d'Economie Numérique (ESEN Manouba)** 🌟  
+Aspiring **Data Analyst** passionate about turning raw data into clear, actionable dashboards 📊  
+Currently focusing on building data analysis projects and strengthening my BI skills 🚀
 
 ---
 
-## 📫 Reach me on
+### 🛠️ Skills & Tools
 
-📫 Email: [Contact Me](mailto:hammamimedali911@gmail.com)</br>
-⭐ Always learning. Always building.
+**Data & Programming:**
+- **SQL** & Relational Databases
+- **Python** (Data Analysis)
+- **Microsoft Excel** (Advanced)
+- **C**
+
+**BI & Visualization:**
+- **Power BI** (Dashboards & KPIs)
+- **Statistics & Business Management**
+
+---
+
+### 📫 Reach me on
+- 💼 **LinkedIn:** [Mohamed Ali Hammami](https://www.linkedin.com/in/hammami-medali-8811153a6)
+- ⭐ Always learning. Always analyzing.
